@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="../assets/enet-banner.png" alt="E-Net Digital Lab — 3D Web, Cloud Infrastructure & VoIP" width="420" />
+  <img src="https://raw.githubusercontent.com/enetdigitallab/.github/main/assets/enet-banner.png" alt="E-Net Digital Lab — 3D Web, Cloud Infrastructure & VoIP" width="420" />
 
   <h1>E-Net Digital Lab</h1>
   <p><strong>Interactive 3D Web • Managed Cloud Infrastructure • Enterprise VoIP</strong></p>
